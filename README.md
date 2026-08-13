@@ -5,7 +5,7 @@ My personal portfolio, built as an interactive page rather than the usual scroll
 Instead of a plain links footer, the contact links hang off a hand-drawn apple tree — click an apple and it shakes loose, scatters a few leaves, and opens the link. There's also a little five-eyed alien named **Klik** sitting in the margin who'll answer questions about me (backed by Gemini, with a sane fallback), and a circular "specimen viewer" that lenses into five small looping worlds, each with its own generated soundscape.
 
 It's deliberately a bit playful. I wanted something that says more about how I think than a bullet list would.
-
+Portfolio - maitreyi-gaur-portfolio.vercel.app
 ---
 
 ## Highlights
